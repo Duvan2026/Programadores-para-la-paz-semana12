@@ -1,0 +1,9 @@
+1.Creación: El ciudadano ingresa a la plataforma, redacta su petición y la registra (Primer clic).
+
+2.Publicación: El sistema almacena la causa en la base de datos y la publica para que sea visible a la comunidad.
+
+3.Adhesión: Otros ciudadanos leen la petición y deciden sumarse apoyándola digitalmente (Segundo clic).
+
+4.Validación: El sistema contabiliza y verifica que los apoyos cumplan con los requisitos mínimos establecidos.
+
+5.Generación: Al alcanzar la meta de respaldos, el sistema genera automáticamente un documento formal en PDF con la petición y las firmas (Tercer clic).

@@ -1,0 +1,10 @@
+AUTOMATIZACIÓN SIMPLE
+
+Evento:
+Nueva causa registrada en la plataforma.
+
+Mensaje:
+"Nueva causa creada en la plataforma. Ingrese al sistema para revisarla y hacer el seguimiento correspondiente."
+
+Información que no debe enviarse por seguridad:
+No se deben enviar números de cédula, direcciones, teléfonos, correos electrónicos, comentarios sensibles, contraseñas ni ningún dato personal de los ciudadanos.

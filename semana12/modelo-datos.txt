@@ -1,0 +1,17 @@
+MODELO DE DATOS SIMPLE
+
+Entidad: Causa
+- id
+- titulo
+- descripcion
+- fecha
+
+Esta entidad sirve para almacenar la información de cada causa o iniciativa comunitaria que se registra en la plataforma, incluyendo su identificación, título, descripción y la fecha de creación.
+
+Entidad: Apoyo
+- id
+- causa_id
+- nombre
+- fecha
+
+Esta entidad sirve para registrar las personas que apoyan una causa. El campo "causa_id" relaciona cada apoyo con la causa correspondiente, permitiendo conocer cuántos apoyos tiene cada iniciativa y cuándo fueron registrados.
